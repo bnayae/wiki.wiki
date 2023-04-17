@@ -1,0 +1,2 @@
+- Problem: `import { **value** CompName } from 'someware'
+  - Solution: https://stackoverflow.com/a/71063465/6127368
