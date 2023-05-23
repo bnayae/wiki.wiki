@@ -12,8 +12,6 @@
     - Testing
       - [Playwright](playwright)
         - [e2e testing](https://github.com/weknow-network/wk-plan/wiki/End-to-End-Tests)
-    - Journeys
-      - [Add New Journey](Add-New-Journey)
     - Frameworks
       - [Next.js](Next.js)
         - [Auth](Auth)
