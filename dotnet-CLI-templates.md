@@ -15,6 +15,7 @@
 ```bash
 # dotnet build --force
 dotnet pack -c Release --force -o .
-dotnet new install . {name-of-the-project}
+dotnet new install . 
+dotnet new eventsourcing {name-of-the-project}
 dotnet new uninstall {groupIdentity}
 ```
