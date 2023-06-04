@@ -35,7 +35,8 @@
 - IDE
   - [Git](Git)
   - [VS Code](VScode)
-    - [Troubleshot](VS-Code-Troubleshot)
+    - [Troubleshoot](VS-Code-Troubleshot)
+  - [dotnet CLI Templates](dotnet-CLI-templates)
 - Cloud
   - AWS
     - [EKS management](EKS-Management)
