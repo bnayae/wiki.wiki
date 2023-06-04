@@ -16,6 +16,7 @@
 # dotnet build --force
 dotnet pack -c Release --force -o .
 dotnet new install . 
-dotnet new eventsourcing -n {name-of-the-project}
+dotnet new evtsrc -n {name-of-the-project}
+dotnet new evtsrc -minimal -n {name-of-the-project}
 dotnet new uninstall {groupIdentity}
 ```
