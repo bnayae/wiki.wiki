@@ -7,3 +7,11 @@
 - [Tutorial: Create an item template](https://learn.microsoft.com/en-us/dotnet/core/tutorials/cli-templates-create-item-template)
 - [WiKi](https://github.com/dotnet/templating/wiki)
 - [Samples](https://github.com/dotnet/dotnet-template-samples)
+
+## NuGet
+
+```bash
+dotnet pack
+dotnet new install {path}
+dotnet new uninstall {groupIdentity}
+```
