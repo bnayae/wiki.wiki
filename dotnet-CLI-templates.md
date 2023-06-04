@@ -13,6 +13,7 @@
 - [Install as NuGet](https://learn.microsoft.com/en-us/dotnet/core/tools/custom-templates#install-a-template-package)
 
 ```bash
+dotnet build --force
 dotnet pack
 dotnet new install {path}
 dotnet new uninstall {groupIdentity}
