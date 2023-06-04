@@ -10,6 +10,8 @@
 
 ## NuGet
 
+- [Install as NuGet](https://learn.microsoft.com/en-us/dotnet/core/tools/custom-templates#install-a-template-package)
+
 ```bash
 dotnet pack
 dotnet new install {path}
