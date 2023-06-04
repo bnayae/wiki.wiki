@@ -13,8 +13,8 @@
 - [Install as NuGet](https://learn.microsoft.com/en-us/dotnet/core/tools/custom-templates#install-a-template-package)
 
 ```bash
-dotnet build --force
-dotnet pack
-dotnet new install {path}
+# dotnet build --force
+dotnet pack -c Release --force -o .
+dotnet new install .
 dotnet new uninstall {groupIdentity}
 ```
