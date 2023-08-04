@@ -37,6 +37,6 @@
   - [VS Code](VScode)
     - [Troubleshoot](VS-Code-Troubleshot)
   - [dotnet CLI Templates](dotnet-CLI-templates)
-- Cloud
+- [Cloud](Cloud-Comparison)
   - AWS
     - [EKS management](EKS-Management)
